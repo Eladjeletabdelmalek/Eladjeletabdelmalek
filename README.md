@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am an AI and data scientist developer who has  worked on many projects. < br> Programming Languages: Python, C, Java, Dart, R <br>Frameworks: Flutter, FastAPI, Streamlit
+I am an AI and data science developer who has  worked on many projects. < br> Programming Languages: Python, C, Java, Dart, R <br>Frameworks: Flutter, FastAPI, Streamlit
 
 
 ## 🌐 Socials:
